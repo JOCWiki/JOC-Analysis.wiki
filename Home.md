@@ -1,0 +1,2 @@
+Welcome to the JOC-Analysis wiki!
+JOCWiki is a QWiki portal employed for NPTEL course 'The Joy of Computing using Python'. The submission is under review. We will publish the datasets once the reviews are live.
